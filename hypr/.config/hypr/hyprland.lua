@@ -1,0 +1,6 @@
+require("config")
+require("monitors")
+require("input")
+require("startup")
+require("keybinds")
+require("rules")

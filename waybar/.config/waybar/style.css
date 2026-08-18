@@ -1,0 +1,95 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+/* ===== Workspaces ===== */
+
+#workspaces {
+    margin: 6px;
+}
+
+#workspaces button {
+    background: rgba(30, 30, 46, 0.90);
+    color: #a6adc8;
+    border-radius: 12px;
+    margin-right: 6px;
+    padding: 0 12px;
+}
+
+#workspaces button.active {
+    background: #89b4fa;
+    color: #1e1e2e;
+}
+
+#workspaces button:hover {
+    background: #74c7ec;
+    color: #1e1e2e;
+}
+
+/* ===== Center Clock ===== */
+
+#clock {
+    background: rgba(30, 30, 46, 0.90);
+    color: #cdd6f4;
+    border-radius: 14px;
+    padding: 0 18px;
+    margin: 6px;
+}
+
+/* ===== Right Modules ===== */
+
+#cpu,
+#memory,
+#backlight,
+#pulseaudio,
+#network,
+#battery {
+    background: rgba(30, 30, 46, 0.90);
+    color: #cdd6f4;
+
+    border-radius: 14px;
+    padding: 0 14px;
+    margin: 6px 4px;
+}
+
+/* Accent colors */
+
+#cpu {
+    color: #89b4fa;
+}
+
+#memory {
+    color: #a6e3a1;
+}
+
+#backlight {
+    color: #f9e2af;
+}
+
+#pulseaudio {
+    color: #f5c2e7;
+}
+
+#network {
+    color: #74c7ec;
+}
+
+#battery {
+    color: #94e2d5;
+}
+
+#tray {
+    background: rgba(30,30,46,0.9);
+    border-radius: 14px;
+    padding: 0 12px;
+    margin: 6px 4px;
+}
+
